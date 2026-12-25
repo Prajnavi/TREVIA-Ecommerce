@@ -56,6 +56,7 @@ The application focuses on a clean user interface, organized product categories,
 | Git & GitHub           | Version control and project hosting |
 
 ## Project Structure
+```
 trevia/
 │
 ├── public/
@@ -106,6 +107,7 @@ trevia/
 ├── package.json
 ├── README.md
 └── vite.config.js
+```
 
 ## Installation and Setup
 
